@@ -1,0 +1,18 @@
+seed: 42
+dataset:
+  name: uci_sentiment_labelled_sentences
+  url: https://archive.ics.uci.edu/static/public/331/sentiment+labelled+sentences.zip
+  format: uci_zip
+llm:
+  backend: ollama
+  model: llama3.2:3b
+  temperature: 0
+  timeout_seconds: 120
+  max_tokens: 16
+  max_requests: 10000
+  retries: 2
+  retry_delay_seconds: 2
+  currency: USD
+  price_date: null
+  input_price_per_million: null
+  output_price_per_million: null

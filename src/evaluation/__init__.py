@@ -1,0 +1,1 @@
+"""Métricas, gráficos e comparação."""

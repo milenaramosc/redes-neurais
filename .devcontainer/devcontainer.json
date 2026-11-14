@@ -1,0 +1,7 @@
+{
+  "name": "RNA Sentimentos",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "ml",
+  "workspaceFolder": "/app",
+  "shutdownAction": "stopCompose"
+}
